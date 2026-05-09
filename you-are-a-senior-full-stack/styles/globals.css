@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 180 20% 98%;
+  --foreground: 222 28% 9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 28% 9%;
+  --muted: 190 20% 92%;
+  --muted-foreground: 220 10% 42%;
+  --primary: 173 80% 32%;
+  --primary-foreground: 0 0% 100%;
+  --border: 190 16% 84%;
+  --input: 190 16% 84%;
+  --ring: 173 80% 32%;
+}
+
+.dark {
+  --background: 220 24% 7%;
+  --foreground: 180 16% 96%;
+  --card: 220 20% 10%;
+  --card-foreground: 180 16% 96%;
+  --muted: 218 18% 16%;
+  --muted-foreground: 218 10% 66%;
+  --primary: 169 72% 45%;
+  --primary-foreground: 220 24% 7%;
+  --border: 218 18% 20%;
+  --input: 218 18% 20%;
+  --ring: 169 72% 45%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+.mesh-bg {
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.24), transparent 28rem),
+    radial-gradient(circle at 78% 10%, rgba(244, 114, 182, 0.12), transparent 24rem),
+    linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--background)) 100%);
+}
+
+.glass {
+  @apply border border-white/35 bg-white/70 shadow-glow backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.06];
+}
